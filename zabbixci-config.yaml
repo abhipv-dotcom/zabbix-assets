@@ -1,0 +1,28 @@
+ZABBIX_URL: "http://192.168.70.203/zabbix/api_jsonrpc.php"
+ZABBIX_USER: "Admin"
+ZABBIX_PASSWORD: "zabbix"
+
+REMOTE: "origin"
+    
+GIT:
+  local_repo: "/home/abi/zabbix-assets"
+  branch: "master"
+  remote: "origin"
+  existing_repo: true
+
+SYNC:
+  templates:
+    enabled: true
+    include:
+      - ".*"
+    exclude: []
+  images:
+    enabled: false
+  maps:
+    enabled: false
+
+BEHAVIOR:
+  allow_delete: false
+  allow_create: true
+  allow_update: true
+
